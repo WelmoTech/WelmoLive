@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+    <!-- Bootstrap -->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+      integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
+      crossorigin="anonymous"
+    />
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Material ui icons - google web fonts -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <title>WelmoLive 蔚墨直播 - Your Premium Live Streaming Partner</title>
+    <meta name="description" content="WelmoLive 蔚墨直播 — Professional live streaming services on TikTok, YouTube Live, Instagram Live, Facebook Live, Amazon Live, Twitch, Whatnot, and Shopify Collabs. Elevate your brand with engaging live content.">
+  </head>
+  <body>
+    <!-- Logo in top left corner -->
+    <div class="top-logo" aria-label="WelmoLive logo">
+      <img src="welmo.png" alt="WelmoLive Logo" class="logo">
+    </div>
+
+    <!-- Language Switcher in top right corner -->
+    <div class="language-switcher" aria-label="Language switcher">
+      <button class="lang-btn active" data-lang="en" aria-label="Switch to English">EN</button>
+      <span class="lang-separator">|</span>
+      <button class="lang-btn" data-lang="zh" aria-label="Switch to Chinese">中文</button>
+    </div>
+
+    <!-- Hero Section with Video -->
+    <section id="hero" class="hero-section" aria-label="Welcome hero section with background video">
+      <div class="video-container">
+        <video id="heroVideo"
+               class="hero-video"
+               autoplay
+               muted
+               loop
+               playsinline
+               webkit-playsinline
+               x5-playsinline
+               controls
+               preload="metadata"
+               aria-label="WelmoLive welcome reel">
+          <source src="welcome_welmo_h264.mp4" type="video/mp4">
+          <source src="welcome_welmo_vp9.webm" type="video/webm">
+          <source src="hls/master.m3u8" type="application/vnd.apple.mpegurl">
+          Your browser does not support the video tag.
+        </video>
+        <noscript>
+          <img src="welmo.png" alt="WelmoLive preview" class="hero-video" />
+        </noscript>
+        <div class="video-overlay" aria-hidden="true"></div>
+        <div class="animated-particles"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="live-badge" data-en="🔴 LIVE" data-zh="🔴 直播中">🔴 LIVE</div>
+        <h1 class="hero-title" data-en="WelmoLive" data-zh="蔚墨直播">WelmoLive</h1>
+        <p class="hero-subtitle" data-en="Your Premium Live Streaming Partner" data-zh="您的专业直播合作伙伴">Your Premium Live Streaming Partner</p>
+        <p class="hero-tagline" data-en="Multi-Platform Streaming • Professional Content • Audience Engagement" data-zh="多平台直播 • 专业内容 • 观众互动">Multi-Platform Streaming • Professional Content • Audience Engagement</p>
+        <div class="scroll-indicator" role="button" tabindex="0" aria-label="Scroll to explore our platforms">
+          <div class="scroll-arrow">
+            <span class="material-icons" aria-hidden="true">keyboard_arrow_down</span>
+          </div>
+          <p class="scroll-text" data-en="Discover More" data-zh="了解更多">Discover More</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Platform Icons Section -->
+    <section id="platforms" class="platforms-section" aria-label="Live Streaming Platforms">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-en="Stream Across All Major Platforms" data-zh="覆盖所有主流直播平台">Stream Across All Major Platforms</h2>
+          <p class="section-subtitle" data-en="WelmoLive delivers professional live streaming services on the platforms that matter most" data-zh="蔚墨直播在最重要的平台上提供专业的直播服务">WelmoLive delivers professional live streaming services on the platforms that matter most</p>
+        </div>
+
+        <div class="platforms-grid">
+          <!-- TikTok Live -->
+          <div class="platform-card" tabindex="0" data-platform="tiktok">
+            <div class="platform-icon-wrapper">
+              <span class="material-icons platform-icon" aria-hidden="true">videocam</span>
+            </div>
+            <h3 class="platform-name" data-en="TikTok Live" data-zh="TikTok 直播">TikTok Live</h3>
+            <p class="platform-description" data-en="Engage with millions instantly" data-zh="即时触达数百万观众">Engage with millions instantly</p>
+            <a href="https://www.tiktok.com/@welmomart" target="_blank" rel="noopener" class="platform-link" aria-label="Learn about TikTok Live">
+              <span data-en="Learn More" data-zh="了解更多">Learn More</span>
+              <span class="material-icons" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- YouTube Live -->
+          <div class="platform-card" tabindex="0" data-platform="youtube">
+            <div class="platform-icon-wrapper">
+              <span class="material-icons platform-icon" aria-hidden="true">play_circle</span>
+            </div>
+            <h3 class="platform-name" data-en="YouTube Live" data-zh="YouTube 直播">YouTube Live</h3>
+            <p class="platform-description" data-en="Professional streaming for creators" data-zh="专业创作者直播平台">Professional streaming for creators</p>
+            <a href="#" target="_blank" rel="noopener" class="platform-link" aria-label="Learn about YouTube Live">
+              <span data-en="Learn More" data-zh="了解更多">Learn More</span>
+              <span class="material-icons" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Instagram Live -->
+          <div class="platform-card" tabindex="0" data-platform="instagram">
+            <div class="platform-icon-wrapper">
+              <span class="material-icons platform-icon" aria-hidden="true">camera_alt</span>
+            </div>
+            <h3 class="platform-name" data-en="Instagram Live" data-zh="Instagram 直播">Instagram Live</h3>
+            <p class="platform-description" data-en="Connect with your followers" data-zh="与粉丝实时互动">Connect with your followers</p>
+            <a href="#" target="_blank" rel="noopener" class="platform-link" aria-label="Learn about Instagram Live">
+              <span data-en="Learn More" data-zh="了解更多">Learn More</span>
+              <span class="material-icons" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Facebook Live -->
+          <div class="platform-card" tabindex="0" data-platform="facebook">
+            <div class="platform-icon-wrapper">
+              <span class="material-icons platform-icon" aria-hidden="true">live_tv</span>
+            </div>
+            <h3 class="platform-name" data-en="Facebook Live" data-zh="Facebook 直播">Facebook Live</h3>
+            <p class="platform-description" data-en="Reach billions worldwide" data-zh="触达全球数十亿用户">Reach billions worldwide</p>
+            <a href="#" target="_blank" rel="noopener" class="platform-link" aria-label="Learn about Facebook Live">
+              <span data-en="Learn More" data-zh="了解更多">Learn More</span>
+              <span class="material-icons" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Amazon Live -->
+          <div class="platform-card" tabindex="0" data-platform="amazon">
+            <div class="platform-icon-wrapper">
+              <span class="material-icons platform-icon" aria-hidden="true">shopping_cart</span>
+            </div>
+            <h3 class="platform-name" data-en="Amazon Live" data-zh="Amazon 直播">Amazon Live</h3>
+            <p class="platform-description" data-en="Live shopping experiences" data-zh="直播购物体验">Live shopping experiences</p>
+            <a href="#" target="_blank" rel="noopener" class="platform-link" aria-label="Learn about Amazon Live">
+              <span data-en="Learn More" data-zh="了解更多">Learn More</span>
+              <span class="material-icons" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Twitch -->
+          <div class="platform-card" tabindex="0" data-platform="twitch">
+            <div class="platform-icon-wrapper">
+              <span class="material-icons platform-icon" aria-hidden="true">sports_esports</span>
+            </div>
+            <h3 class="platform-name" data-en="Twitch" data-zh="Twitch">Twitch</h3>
+            <p class="platform-description" data-en="Gaming & entertainment hub" data-zh="游戏娱乐直播中心">Gaming & entertainment hub</p>
+            <a href="#" target="_blank" rel="noopener" class="platform-link" aria-label="Learn about Twitch">
+              <span data-en="Learn More" data-zh="了解更多">Learn More</span>
+              <span class="material-icons" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Whatnot -->
+          <div class="platform-card" tabindex="0" data-platform="whatnot">
+            <div class="platform-icon-wrapper">
+              <span class="material-icons platform-icon" aria-hidden="true">sell</span>
+            </div>
+            <h3 class="platform-name" data-en="Whatnot" data-zh="Whatnot">Whatnot</h3>
+            <p class="platform-description" data-en="Live selling marketplace" data-zh="直播销售市场">Live selling marketplace</p>
+            <a href="#" target="_blank" rel="noopener" class="platform-link" aria-label="Learn about Whatnot">
+              <span data-en="Learn More" data-zh="了解更多">Learn More</span>
+              <span class="material-icons" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Shopify Collabs -->
+          <div class="platform-card" tabindex="0" data-platform="shopify">
+            <div class="platform-icon-wrapper">
+              <span class="material-icons platform-icon" aria-hidden="true">group_work</span>
+            </div>
+            <h3 class="platform-name" data-en="Shopify Collabs" data-zh="Shopify 合作">Shopify Collabs</h3>
+            <p class="platform-description" data-en="Creator partnerships & commerce" data-zh="创作者合作与电商">Creator partnerships & commerce</p>
+            <a href="#" target="_blank" rel="noopener" class="platform-link" aria-label="Learn about Shopify Collabs">
+              <span data-en="Learn More" data-zh="了解更多">Learn More</span>
+              <span class="material-icons" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section" aria-label="Why Choose WelmoLive">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-en="Why Choose WelmoLive" data-zh="为什么选择蔚墨直播">Why Choose WelmoLive</h2>
+          <p class="section-subtitle" data-en="We're committed to delivering exceptional live streaming experiences" data-zh="我们致力于提供卓越的直播体验">We're committed to delivering exceptional live streaming experiences</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <div class="feature-card" tabindex="0">
+            <div class="feature-icon">
+              <span class="material-icons" aria-hidden="true">high_quality</span>
+            </div>
+            <h3 class="feature-title" data-en="Professional Quality" data-zh="专业品质">Professional Quality</h3>
+            <p class="feature-description" data-en="Crystal-clear HD/4K streaming with professional production values that captivate your audience." data-zh="高清/4K 流畅直播，专业制作水准，吸引您的观众。">Crystal-clear HD/4K streaming with professional production values that captivate your audience.</p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-card" tabindex="0">
+            <div class="feature-icon">
+              <span class="material-icons" aria-hidden="true">people</span>
+            </div>
+            <h3 class="feature-title" data-en="Audience Engagement" data-zh="观众互动">Audience Engagement</h3>
+            <p class="feature-description" data-en="Interactive features and real-time chat management to boost viewer engagement and retention." data-zh="互动功能和实时聊天管理，提升观众参与度和留存率。">Interactive features and real-time chat management to boost viewer engagement and retention.</p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-card" tabindex="0">
+            <div class="feature-icon">
+              <span class="material-icons" aria-hidden="true">devices</span>
+            </div>
+            <h3 class="feature-title" data-en="Multi-Platform Streaming" data-zh="多平台直播">Multi-Platform Streaming</h3>
+            <p class="feature-description" data-en="Simultaneously broadcast to multiple platforms, maximizing your reach and audience." data-zh="同时在多个平台直播，最大化您的覆盖范围和观众群体。">Simultaneously broadcast to multiple platforms, maximizing your reach and audience.</p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="feature-card" tabindex="0">
+            <div class="feature-icon">
+              <span class="material-icons" aria-hidden="true">analytics</span>
+            </div>
+            <h3 class="feature-title" data-en="Real-Time Analytics" data-zh="实时分析">Real-Time Analytics</h3>
+            <p class="feature-description" data-en="Comprehensive insights and metrics to track performance and optimize your content strategy." data-zh="全面的洞察和指标，追踪表现并优化您的内容策略。">Comprehensive insights and metrics to track performance and optimize your content strategy.</p>
+          </div>
+
+          <!-- Feature 5 -->
+          <div class="feature-card" tabindex="0">
+            <div class="feature-icon">
+              <span class="material-icons" aria-hidden="true">support_agent</span>
+            </div>
+            <h3 class="feature-title" data-en="24/7 Technical Support" data-zh="24/7技术支持">24/7 Technical Support</h3>
+            <p class="feature-description" data-en="Expert technical team available round-the-clock to ensure smooth, uninterrupted streaming." data-zh="专业技术团队全天候待命，确保流畅不间断的直播。">Expert technical team available round-the-clock to ensure smooth, uninterrupted streaming.</p>
+          </div>
+
+          <!-- Feature 6 -->
+          <div class="feature-card" tabindex="0">
+            <div class="feature-icon">
+              <span class="material-icons" aria-hidden="true">monetization_on</span>
+            </div>
+            <h3 class="feature-title" data-en="Monetization Tools" data-zh="变现工具">Monetization Tools</h3>
+            <p class="feature-description" data-en="Integrated donation, tipping, and e-commerce features to maximize revenue from your streams." data-zh="集成捐赠、打赏和电商功能，最大化您的直播收入。">Integrated donation, tipping, and e-commerce features to maximize revenue from your streams.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section" aria-label="Our Live Streaming Services">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-en="Our Live Streaming Services" data-zh="我们的直播服务">Our Live Streaming Services</h2>
+          <p class="section-subtitle" data-en="Comprehensive solutions tailored to your live streaming needs" data-zh="针对您的直播需求量身定制的综合解决方案">Comprehensive solutions tailored to your live streaming needs</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div class="service-card" tabindex="0">
+            <div class="service-icon">
+              <span class="material-icons" aria-hidden="true">live_tv</span>
+            </div>
+            <h3 class="service-title" data-en="Live Commerce" data-zh="直播电商">Live Commerce</h3>
+            <p class="service-description" data-en="Product showcases with real-time purchasing" data-zh="产品展示和实时购买">Product showcases with real-time purchasing</p>
+            <div class="service-stats">
+              <span class="stat-icon">📈</span>
+              <span class="stat-text" data-en="Boost sales by 300%" data-zh="销量提升 300%">Boost sales by 300%</span>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card" tabindex="0">
+            <div class="service-icon">
+              <span class="material-icons" aria-hidden="true">school</span>
+            </div>
+            <h3 class="service-title" data-en="Educational Streams" data-zh="教育直播">Educational Streams</h3>
+            <p class="service-description" data-en="Webinars, tutorials, and online classes" data-zh="网络研讨会、教程和在线课程">Webinars, tutorials, and online classes</p>
+            <div class="service-stats">
+              <span class="stat-icon">🎓</span>
+              <span class="stat-text" data-en="Engage learners globally" data-zh="全球学员互动">Engage learners globally</span>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card" tabindex="0">
+            <div class="service-icon">
+              <span class="material-icons" aria-hidden="true">event</span>
+            </div>
+            <h3 class="service-title" data-en="Event Broadcasting" data-zh="活动直播">Event Broadcasting</h3>
+            <p class="service-description" data-en="Conferences, concerts, and special events" data-zh="会议、音乐会和特别活动">Conferences, concerts, and special events</p>
+            <div class="service-stats">
+              <span class="stat-icon">🎪</span>
+              <span class="stat-text" data-en="Unlimited reach" data-zh="无限触达">Unlimited reach</span>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card" tabindex="0">
+            <div class="service-icon">
+              <span class="material-icons" aria-hidden="true">campaign</span>
+            </div>
+            <h3 class="service-title" data-en="Brand Marketing" data-zh="品牌营销">Brand Marketing</h3>
+            <p class="service-description" data-en="Product launches and brand storytelling" data-zh="产品发布和品牌故事">Product launches and brand storytelling</p>
+            <div class="service-stats">
+              <span class="stat-icon">✨</span>
+              <span class="stat-text" data-en="Build brand awareness" data-zh="建立品牌知名度">Build brand awareness</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="cta" class="cta-section" aria-label="Start Streaming">
+      <div class="container">
+        <div class="cta-content">
+          <h2 class="cta-title" data-en="Ready to Go Live?" data-zh="准备开始直播了吗？">Ready to Go Live?</h2>
+          <p class="cta-subtitle" data-en="Partner with WelmoLive and take your content to the next level across all major platforms!" data-zh="与蔚墨直播合作，在所有主要平台上将您的内容提升到新的水平！">Partner with WelmoLive and take your content to the next level across all major platforms!</p>
+          <div class="cta-buttons">
+            <a href="#platforms" class="cta-btn primary" data-en="Explore Platforms" data-zh="探索平台">Explore Platforms</a>
+            <a href="mailto:haokinus@gmail.com" class="cta-btn secondary" data-en="Contact Us" data-zh="联系我们">Contact Us</a>
+          </div>
+          <div class="cta-stats">
+            <div class="stat-item">
+              <div class="stat-number" data-en="8+" data-zh="8+">8+</div>
+              <div class="stat-label" data-en="Platforms" data-zh="平台">Platforms</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-en="1M+" data-zh="100万+">1M+</div>
+              <div class="stat-label" data-en="Viewers" data-zh="观众">Viewers</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-en="24/7" data-zh="24/7">24/7</div>
+              <div class="stat-label" data-en="Support" data-zh="支持">Support</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container text-center">
+        <div class="footer-brand">
+          <h3 data-en="WelmoLive" data-zh="蔚墨直播">WelmoLive</h3>
+          <p data-en="Your Premium Live Streaming Partner" data-zh="您的专业直播合作伙伴">Your Premium Live Streaming Partner</p>
+        </div>
+        <div class="footer-platforms">
+          <p class="platforms-list" data-en="TikTok • YouTube • Instagram • Facebook • Amazon • Twitch • Whatnot • Shopify" data-zh="TikTok • YouTube • Instagram • Facebook • Amazon • Twitch • Whatnot • Shopify">TikTok • YouTube • Instagram • Facebook • Amazon • Twitch • Whatnot • Shopify</p>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.tiktok.com/@welmomart" target="_blank" rel="noopener" aria-label="Follow us on TikTok">
+            <span class="material-icons">videocam</span>
+          </a>
+        </div>
+        <p class="footer-copyright" data-en="&copy; 2024 WelmoLive 蔚墨直播. All rights reserved." data-zh="&copy; 2024 蔚墨直播。保留所有权利。">&copy; 2024 WelmoLive 蔚墨直播. All rights reserved.</p>
+        <p class="footer-contact"><span data-en="Contact:" data-zh="联系方式:">Contact:</span> <a href="mailto:haokinus@gmail.com">haokinus@gmail.com</a></p>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+
+    <script>
+      // Smooth scrolling for scroll indicator
+      const scrollIndicator = document.querySelector('.scroll-indicator');
+      if (scrollIndicator) {
+        const toNext = () => document.querySelector('#platforms').scrollIntoView({ behavior: 'smooth' });
+        scrollIndicator.addEventListener('click', toNext);
+        scrollIndicator.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') toNext(); });
+      }
+
+      // Smooth scroll for CTA button
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          const href = this.getAttribute('href');
+          if (href !== '#') {
+            e.preventDefault();
+            const target = document.querySelector(href);
+            if (target) {
+              target.scrollIntoView({ behavior: 'smooth' });
+            }
+          }
+        });
+      });
+
+      // Parallax effect for hero video
+      (function () {
+        const parallax = document.querySelector('.hero-video');
+        const enabled = window.matchMedia('(min-width: 768px)').matches;
+        if (!enabled || !parallax) return;
+        window.addEventListener('scroll', function () {
+          const scrolled = window.pageYOffset;
+          const speed = scrolled * 0.5;
+          parallax.style.transform = `translateY(${speed}px)`;
+        });
+      })();
+
+      // Enhanced fade in animation for cards
+      const isMobile = window.innerWidth <= 768;
+      const observerOptions = { 
+        threshold: isMobile ? 0.05 : 0.1, 
+        rootMargin: isMobile ? '0px 0px -20px 0px' : '0px 0px -50px 0px' 
+      };
+      
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => { 
+          if (entry.isIntersecting) {
+            entry.target.classList.add('fade-in');
+            setTimeout(() => {
+              entry.target.style.opacity = '1';
+              if (entry.target.classList.contains('service-card')) {
+                entry.target.style.transform = 'translateY(0) rotateX(0)';
+              } else {
+                entry.target.style.transform = 'translateY(0) scale(1)';
+              }
+            }, 100);
+          }
+        });
+      }, observerOptions);
+      
+      document.querySelectorAll('.platform-card, .feature-card, .service-card').forEach((card, index) => {
+        observer.observe(card);
+        card.style.transitionDelay = `${index * 0.1}s`;
+      });
+
+      // Animate section headers
+      const headerObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, { threshold: 0.2 });
+      
+      document.querySelectorAll('.section-header').forEach(header => {
+        headerObserver.observe(header);
+      });
+
+      // Video compatibility
+      (function initHeroVideo() {
+        var video = document.getElementById('heroVideo');
+        if (!video) return;
+
+        video.addEventListener('error', function(e) {
+          console.log('Video error occurred:', e);
+          video.style.display = 'none';
+        });
+
+        video.addEventListener('loadeddata', function() {
+          console.log('Video loaded successfully');
+        });
+
+        video.addEventListener('canplay', function() {
+          video.play().catch(function(error) {
+            console.log('Autoplay prevented:', error);
+            video.controls = true;
+          });
+        });
+
+        document.addEventListener('WeixinJSBridgeReady', function () {
+          if (video && video.play) {
+            video.play().catch(function(error) {
+              console.log('WeChat autoplay failed:', error);
+              video.controls = true;
+            });
+          }
+        }, false);
+
+        var hasPlayed = false;
+        function tryPlay() {
+          if (!hasPlayed && video && video.play) {
+            video.play().catch(function(error) {
+              console.log('User interaction play failed:', error);
+              video.controls = true;
+            });
+            hasPlayed = true;
+          }
+        }
+
+        window.addEventListener('touchstart', tryPlay, { passive: true, once: true });
+        window.addEventListener('click', tryPlay, { passive: true, once: true });
+      })();
+
+      // Mobile enhancements
+      (function mobileEnhancements() {
+        const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        
+        if (isMobile) {
+          document.body.classList.add('mobile-device');
+          
+          let ticking = false;
+          function updateScrollEffects() {
+            if (!ticking) {
+              requestAnimationFrame(() => {
+                ticking = false;
+              });
+              ticking = true;
+            }
+          }
+          
+          window.addEventListener('scroll', updateScrollEffects, { passive: true });
+          
+          document.querySelectorAll('.platform-card, .feature-card, .service-card, .platform-link, .scroll-indicator').forEach(element => {
+            element.addEventListener('touchstart', function() {
+              this.style.transform = this.style.transform.replace('scale(1)', 'scale(0.98)');
+            }, { passive: true });
+            
+            element.addEventListener('touchend', function() {
+              setTimeout(() => {
+                this.style.transform = this.style.transform.replace('scale(0.98)', 'scale(1)');
+              }, 100);
+            }, { passive: true });
+          });
+        }
+        
+        window.addEventListener('orientationchange', function() {
+          setTimeout(() => {
+            const vh = window.innerHeight * 0.01;
+            document.documentElement.style.setProperty('--vh', `${vh}px`);
+          }, 100);
+        });
+        
+        const vh = window.innerHeight * 0.01;
+        document.documentElement.style.setProperty('--vh', `${vh}px`);
+      })();
+
+      // Loading animation
+      window.addEventListener('load', function() {
+        document.body.classList.add('loaded');
+        
+        setTimeout(() => {
+          const heroTitle = document.querySelector('.hero-title');
+          const heroSubtitle = document.querySelector('.hero-subtitle');
+          const heroTagline = document.querySelector('.hero-tagline');
+          const scrollIndicator = document.querySelector('.scroll-indicator');
+          
+          if (heroTitle) heroTitle.style.animationPlayState = 'running';
+          if (heroSubtitle) heroSubtitle.style.animationPlayState = 'running';
+          if (heroTagline) heroTagline.style.animationPlayState = 'running';
+          if (scrollIndicator) scrollIndicator.style.animationPlayState = 'running';
+        }, 100);
+      });
+
+      // Language switching
+      (function initLanguageSwitcher() {
+        const langButtons = document.querySelectorAll('.lang-btn');
+        const elementsWithTranslation = document.querySelectorAll('[data-en][data-zh]');
+        
+        let currentLang = localStorage.getItem('welmolive-language') || 'en';
+        
+        setLanguage(currentLang);
+        
+        langButtons.forEach(btn => {
+          btn.addEventListener('click', function() {
+            const selectedLang = this.getAttribute('data-lang');
+            if (selectedLang !== currentLang) {
+              setLanguage(selectedLang);
+              currentLang = selectedLang;
+              
+              localStorage.setItem('welmolive-language', selectedLang);
+              
+              this.style.transform = 'scale(0.95)';
+              setTimeout(() => {
+                this.style.transform = '';
+              }, 150);
+            }
+          });
+        });
+        
+        function setLanguage(lang) {
+          langButtons.forEach(btn => {
+            btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+          });
+          
+          elementsWithTranslation.forEach(element => {
+            const text = element.getAttribute(`data-${lang}`);
+            if (text) {
+              const tempDiv = document.createElement('div');
+              tempDiv.innerHTML = text;
+              
+              // Handle both text content and HTML content
+              if (element.tagName === 'A' || element.classList.contains('cta-btn')) {
+                element.textContent = tempDiv.textContent || tempDiv.innerText || text;
+              } else {
+                element.textContent = tempDiv.textContent || tempDiv.innerText || text;
+              }
+            }
+          });
+          
+          document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+          
+          if (lang === 'zh') {
+            document.title = 'WelmoLive 蔚墨直播 - 您的专业直播合作伙伴';
+            const metaDesc = document.querySelector('meta[name="description"]');
+            if (metaDesc) {
+              metaDesc.content = 'WelmoLive 蔚墨直播 — 专业直播服务，覆盖TikTok、YouTube、Instagram、Facebook、Amazon、Twitch、Whatnot和Shopify Collabs平台。用引人入胜的直播内容提升您的品牌。';
+            }
+          } else {
+            document.title = 'WelmoLive 蔚墨直播 - Your Premium Live Streaming Partner';
+            const metaDesc = document.querySelector('meta[name="description"]');
+            if (metaDesc) {
+              metaDesc.content = 'WelmoLive 蔚墨直播 — Professional live streaming services on TikTok, YouTube Live, Instagram Live, Facebook Live, Amazon Live, Twitch, Whatnot, and Shopify Collabs. Elevate your brand with engaging live content.';
+            }
+          }
+        }
+      })();
+
+      // Floating animation for platform cards
+      setInterval(() => {
+        document.querySelectorAll('.platform-card, .service-card').forEach((card, index) => {
+          const delay = index * 200;
+          setTimeout(() => {
+            card.style.animation = 'floatCard 3s ease-in-out';
+            setTimeout(() => {
+              card.style.animation = '';
+            }, 3000);
+          }, delay);
+        });
+      }, 10000);
+    </script>
+  </body>
+</html>
